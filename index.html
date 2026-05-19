@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurant Pinkhot - A Five-Star Luxury Dining Experience in Westlands, Nairobi">
+    <title>Restaurant Pinkhot | Luxury Dining in Nairobi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-animate">🍽</div>
+            <h1>Restaurant Pinkhot</h1>
+            <p>Luxury Dining Redefined</p>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>✦ PINKHOT</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating Reservation Button -->
+    <button class="floating-btn" id="floatingBtn">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Reserve</span>
+    </button>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-background">
+                <div class="particles"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Restaurant Pinkhot</h1>
+                <h2 class="hero-subtitle">Luxury Dining Redefined</h2>
+                <p class="hero-description">A Five-Star Culinary Experience in Westlands, Nairobi</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="reserveBtn">Reserve a Table</button>
+                    <button class="btn btn-secondary" id="menuBtn">Explore Menu</button>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll to explore</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Pinkhot</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">Experience the epitome of fine dining in Nairobi's most exclusive
+                            destination.</p>
+                        <p>Restaurant Pinkhot is a five-star culinary destination nestled in the heart of Westlands,
+                            Nairobi. Our establishment combines the timeless elegance of classic fine dining with
+                            cutting-edge modern gastronomy, creating an unforgettable symphony of flavors and ambiance.
+                        </p>
+                        <p>Led by world-class chefs with Michelin-star experience, we craft exquisite dishes that
+                            celebrate both African heritage and international excellence. Every detail, from our
+                            hand-curated wine collection to our bespoke interior design, reflects our commitment to
+                            perfection.</p>
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <i class="fas fa-user-tie"></i>
+                                <h3>World-Class Chefs</h3>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-wine-glass"></i>
+                                <h3>Premium Wine Collection</h3>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-sparkles"></i>
+                                <h3>Luxury Ambiance</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/about-banner.png" alt="Pinkhot luxury interior" class="about-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu" id="menu">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Signature Menu</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="menu-tabs">
+                    <button class="menu-tab-btn active" data-category="african">African Fusion</button>
+                    <button class="menu-tab-btn" data-category="international">International</button>
+                    <button class="menu-tab-btn" data-category="steaks">Premium Steaks</button>
+                    <button class="menu-tab-btn" data-category="seafood">Seafood</button>
+                    <button class="menu-tab-btn" data-category="desserts">Desserts</button>
+                    <button class="menu-tab-btn" data-category="cocktails">Cocktails</button>
+                </div>
+
+                <div class="menu-items">
+                    <!-- African Fusion -->
+                    <div class="menu-category active" data-category="african">
+                        <div class="menu-card">
+                            <div class="menu-card-image"><img src="/images/banner-3.jpg" alt=""></div>
+                            <h3>Nyama Choma Reimagined</h3>
+                            <p class="menu-price">KES 2,500</p>
+                            <p class="menu-description">Grilled tender beef with truffle jus, charred vegetables, and
+                                saffron risotto</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Sukuma Wiki Soufflé</h3>
+                            <p class="menu-price">KES 1,800</p>
+                            <p class="menu-description">Light and airy soufflé with collard greens and Parmesan cream
+                            </p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Ugali Crusted Fish</h3>
+                            <p class="menu-price">KES 2,200</p>
+                            <p class="menu-description">Pan-seared tilapia with crispy ugali crust, lemon beurre blanc
+                            </p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Chapati Tart</h3>
+                            <p class="menu-price">KES 1,600</p>
+                            <p class="menu-description">Crispy chapati shell filled with roasted vegetables and herb
+                                cream</p>
+                        </div>
+                    </div>
+
+                    <!-- International -->
+                     
+                    <div class="menu-category" data-category="international">
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Pan-Seared Foie Gras</h3>
+                            <p class="menu-price">KES 3,200</p>
+                            <p class="menu-description">Seared foie gras with brioche and berry gastrique</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Lobster Thermidor</h3>
+                            <p class="menu-price">KES 3,800</p>
+                            <p class="menu-description">Classic French elegance with Gruyère and cognac cream</p>
+                        </div>
+                        
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Beef Wellington</h3>
+                            <p class="menu-price">KES 3,500</p>
+                            <p class="menu-description">Prime beef tenderloin wrapped in mushroom duxelles and flaky
+                                pastry</p>
+                               
+                        </div>
+                        
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Risotto Al Tartufo</h3>
+                            <p class="menu-price">KES 2,800</p>
+                            <p class="menu-description">Creamy Arborio risotto with fresh black truffle shavings</p>
+                        </div>
+                    </div>
+
+                    <!-- Premium Steaks -->
+                     
+                    <div class="menu-category" data-category="steaks">
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Prime Ribeye</h3>
+                            <p class="menu-price">KES 3,900</p>
+                            <p class="menu-description">32oz Japanese Wagyu ribeye, dry-aged for 45 days</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Filet Mignon</h3>
+                            <p class="menu-price">KES 4,200</p>
+                            <p class="menu-description">Tender filet with roasted peppercorn crust and truffle butter
+                            </p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>T-Bone Porterhouse</h3>
+                            <p class="menu-price">KES 3,600</p>
+                            <p class="menu-description">Premium cut with bone marrow and seasonal vegetables</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Tomahawk Steak</h3>
+                            <p class="menu-price">KES 5,000</p>
+                            <p class="menu-description">Dramatic 42oz porterhouse, carved tableside</p>
+                        </div>
+                    </div>
+                
+                    <!-- Seafood -->
+                    <div class="menu-category" data-category="seafood">
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Catch of the Day</h3>
+                            <p class="menu-price">KES 2,600</p>
+                            <p class="menu-description">Fresh daily selection, prepared to perfection</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Grilled King Prawns</h3>
+                            <p class="menu-price">KES 3,200</p>
+                            <p class="menu-description">Jumbo prawns with garlic, chili, and lemon oil</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Oyster Selection</h3>
+                            <p class="menu-price">KES 2,400</p>
+                            <p class="menu-description">Half dozen fresh oysters with mignonette and caviar</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Seafood Platter Royale</h3>
+                            <p class="menu-price">KES 5,500</p>
+                            <p class="menu-description">A luxurious medley of lobster, prawns, crab, and oysters</p>
+                        </div>
+                    </div>
+
+                    <!-- Desserts -->
+                     
+                    <div class="menu-category" data-category="desserts">
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Chocolate Soufflé</h3>
+                            <p class="menu-price">KES 1,200</p>
+                            <p class="menu-description">Decadent dark chocolate with molten center and gold leaf</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Crème Brûlée</h3>
+                            <p class="menu-price">KES 1,000</p>
+                            <p class="menu-description">Classic French custard with caramelized sugar crust</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Champagne Panna Cotta</h3>
+                            <p class="menu-price">KES 1,400</p>
+                            <p class="menu-description">Silky panna cotta infused with champagne and berries</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Gold Leaf Dessert Medley</h3>
+                            <p class="menu-price">KES 1,800</p>
+                            <p class="menu-description">Artistic combination of pastry, mousse, and gold accents</p>
+                        </div>
+                    </div>
+              
+                
+                    <!-- Cocktails -->
+                    
+                    <div class="menu-category" data-category="cocktails">
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Pinkhot Signature</h3>
+                            <p class="menu-price">KES 800</p>
+                            <p class="menu-description">Premium vodka, rose petal liqueur, champagne, and gold dust</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Royal Blue Martini</h3>
+                            <p class="menu-price">KES 750</p>
+                            <p class="menu-description">Classic martini with a blue curaçao twist and silver leaf</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Old Fashioned Elegance</h3>
+                            <p class="menu-price">KES 850</p>
+                            <p class="menu-description">Premium whiskey, bitters, and crystallized gold</p>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-card-image"></div>
+                            <h3>Luxury Champagne Cocktail</h3>
+                            <p class="menu-price">KES 1,200</p>
+                            <p class="menu-description">Dom Pérignon, honey liqueur, and edible flowers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    
+     <!-- Experience Section -->
+      
+        <section class="experience" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <h5>Luxury Experience</h5>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="experience-grid">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>VIP Dining Rooms</h3>
+                        <p>Intimate private spaces with personalized service for the most discerning guests</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>Live Jazz Nights</h3>
+                        <p>Enjoy world-class jazz performances every Friday and Saturday evening</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <h3>Rooftop Dining</h3>
+                        <p>Dine under the stars with panoramic views of Nairobi's skyline</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-glass-cheers"></i>
+                        </div>
+                        <h3>Private Events</h3>
+                        <p>Host your most memorable occasions in our exclusive event spaces</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-wine-glass"></i>
+                        </div>
+                        <h3>Wine Collection</h3>
+                        <p>Curated selection of rare wines from prestigious vineyards worldwide</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-chef"></i>
+                        </div>
+                        <h3>Chef's Table</h3>
+                        <p>Exclusive tasting menus crafted personally by our executive chef</p>
+                    </div>
+                </div>
+            </div>
+        </section> 
+
+        <!-- Gallery Section -->
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <div class="section-header">
+                    <h5>Gallery</h5>
+                    <div class="header-line"></div>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-item-large">
+                        <div class="gallery-image"></div>
+                        <div class="gallery-overlay">
+                            <h3>Main Dining Hall</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image"></div>
+                        <div class="gallery-overlay">
+                            <h3>Signature Dishes</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image"></div>
+                        <div class="gallery-overlay">
+                            <h3>Rooftop Bar</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image"></div>
+                        <div class="gallery-overlay">
+                            <h3>Private Room</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image"></div>
+                        <div class="gallery-overlay">
+                            <h3>Plated Artistry</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-large">
+                        <div class="gallery-image"></div>
+                        <div class="gallery-overlay">
+                            <h3>Ambient Lighting</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Guest Testimonials</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">Restaurant Pinkhot exceeded every expectation. The culinary
+                            artistry combined with impeccable service created an unforgettable evening.</p>
+                        <p class="testimonial-author">— Mega, CEO</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">A masterpiece of fine dining. The ambiance, the food, the wine
+                            selection—everything is absolutely perfect. Highly recommended</p>
+                        <p class="testimonial-author">— Victoria Chen, Hospitality Critic</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">From the moment we arrived, we felt like royalty. The attention to
+                            detail is extraordinary. This is dining at its finest in Nairobi.</p>
+                        <p class="testimonial-author">— James & Sophie Williams, Guests</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">The chef's tasting menu is a culinary journey through flavors and
+                            textures I've never experienced before. Simply exquisite</p>
+                        <p class="testimonial-author">— Dr. Ahmed Hassan, Food Enthusiast</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="reservation" id="reservation">
+            <div class="container">
+                <div class="reservation-content">
+                    <div class="reservation-text">
+                        <h2>Reserve Your Table</h2>
+                        <p>Experience luxury fine dining at its finest. Reserve your table at Restaurant Pinkhot and
+                            prepare for an evening of culinary excellence.</p>
+                    </div>
+                    <form class="reservation-form" id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="requests">Special Requests</label>
+                            <textarea id="requests" name="requests" rows="4"
+                                placeholder="Any special dietary requirements or preferences?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contact & Location</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Westlands, Nairobi, Kenya</p>
+                                <p>Nairobi 00100</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Telephone</h3>
+                                <p>+254 (0) 712 345 678</p>
+                                <p>+254 (0) 720 987 654</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>reservations@pinkhot.co.ke</p>
+                                <p>info@pinkhot.co.ke</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Opening Hours</h3>
+                                <p>Tuesday - Thursday: 6:00 PM - 11:00 PM</p>
+                                <p>Friday - Saturday: 6:00 PM - 12:00 AM</p>
+                                <p>Sunday- 12:00 PM : 10:00 PM</p>
+                                <p>Monday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-map">
+                        <div class="map-frame">
+                            <iframe
+                                src="https://maps.google.com/maps?q=Westlands%20Nairobi%20Kenya&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                title="Restaurant Pinkhot Location in Westlands, Nairobi">
+                            </iframe>
+                        </div>
+                        <a href="https://maps.google.com/maps?daddr=Westlands+Nairobi+Kenya" target="_blank"
+                            rel="noreferrer" class="btn btn-secondary map-directions">Get Directions</a>
+                    </div>
+                </div>
+                <div class="social-media">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Restaurant Pinkhot</h4>
+                    <p>Luxury Dining Redefined</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reservation">Reserve</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Westlands, Nairobi, Kenya</p>
+                    <p>+254 712 345 678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Restaurant Pinkhot. All rights reserved. | Luxury Dining Experience</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div class="modal" id="reservationModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Reserve Your Table</h2>
+            <form class="reservation-form" id="modalReservationForm">
+                <div class="form-group">
+                    <label for="modalName">Name</label>
+                    <input type="text" id="modalName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="modalEmail">Email</label>
+                    <input type="email" id="modalEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="modalPhone">Phone</label>
+                    <input type="tel" id="modalPhone" name="phone" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="modalDate">Date</label>
+                        <input type="date" id="modalDate" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="modalTime">Time</label>
+                        <input type="time" id="modalTime" name="time" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="modalGuests">Number of Guests</label>
+                    <select id="modalGuests" name="guests" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6+ Guests</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="modalRequests">Special Requests</label>
+                    <textarea id="modalRequests" name="requests" rows="3"
+                        placeholder="Any special requests?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Reserve Now</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
